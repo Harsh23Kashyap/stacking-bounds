@@ -1,0 +1,141 @@
+{
+  "scope": "Reviewed public derivative; manifest excludes its own hash",
+  "files": [
+    {
+      "path": ".github/workflows/pages.yml",
+      "bytes": 1124,
+      "sha256": "a2531183aa955dfe5bf94d14f883c4566d78ddeb929534ef98e4da8499f1b1ff"
+    },
+    {
+      "path": "FINDINGS.md",
+      "bytes": 2981,
+      "sha256": "c3ebb339bd49cb3c57eebc932739422e99d4feb7abdb7e6c41811694dd5d0d22"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1070,
+      "sha256": "1569586c389171d91787d154fcc61fda7f884812ebc9854855e683850a124724"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 314,
+      "sha256": "397e7b9bf1e42fc726d54e57a9c6c6a3cbd0695d4f46a06f7e9d2b86defeb577"
+    },
+    {
+      "path": "QUALITY.md",
+      "bytes": 1696,
+      "sha256": "a8ef5ddd813883155a9cac9488409f942b0a8d438d7efb4f5f41a1305a82f323"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1791,
+      "sha256": "2f349d3e3c462cc25ed86aee956f4c76832a7d07d830ec8e97abd3691fb8795d"
+    },
+    {
+      "path": "SOURCES.md",
+      "bytes": 1782,
+      "sha256": "8fed3eb93b1a570b1eb055283f2260ebc811287dc25b534c963ed6f41425f2e0"
+    },
+    {
+      "path": "analysis/checker-correction.md",
+      "bytes": 416,
+      "sha256": "270ffc9af914830bfe669994046dd5ec404cbc6c1941e52d3ee1ebd4a63e0a55"
+    },
+    {
+      "path": "analysis/downloads.json",
+      "bytes": 148,
+      "sha256": "1176230faf4cc1ee6ad783942d3a3fe315de6f76900af13251a66f3fd36d42df"
+    },
+    {
+      "path": "analysis/environment.json",
+      "bytes": 219,
+      "sha256": "bb51b6985fe3d3651019a736107baac97194a1e89b85fea2b45081698b9f49ca"
+    },
+    {
+      "path": "analysis/replay.json",
+      "bytes": 126,
+      "sha256": "a7734f96934478b6837d7c28369cfaba4229767e42bc8bd461f0b8694e79f1f9"
+    },
+    {
+      "path": "analysis/validation.json",
+      "bytes": 664,
+      "sha256": "b44e32f243aa476ec643ba7fc36578c986fb12cfbf62e242eeb7fa349a5b4e52"
+    },
+    {
+      "path": "build.py",
+      "bytes": 831,
+      "sha256": "8ee210edcfadae735eb51273ad682e3de8f4bc580cc64762972de6ff327757da"
+    },
+    {
+      "path": "code/check.py",
+      "bytes": 5752,
+      "sha256": "6f4b8d39523d34180f37c9e6dfe577c22624b8286765242213f43fe0ec27c6b4"
+    },
+    {
+      "path": "code/run.py",
+      "bytes": 3492,
+      "sha256": "558242002540681c7507d4507e73e3b04140b1fd379396f22d96f01babf6be11"
+    },
+    {
+      "path": "results/study.json",
+      "bytes": 1466592,
+      "sha256": "4a3e957d68ae26220e15c1500fc880b12b6119ff36916d5e94a125bb805ef98c"
+    },
+    {
+      "path": "src/app.js",
+      "bytes": 10451,
+      "sha256": "9dfdea0edd9f8f0112f06478226576c8498f33f1cc258e358b0f6107f0ada3a5"
+    },
+    {
+      "path": "study/PROTOCOL.md",
+      "bytes": 4574,
+      "sha256": "b0372b78dfc1b66d76336cedda4701d7285b6fe015c6243209bfa0e16fbf8ae1"
+    },
+    {
+      "path": "study/inputs.json",
+      "bytes": 2293,
+      "sha256": "feb43ee765c79e8df8ffd044124758860f25c35872cd8d61852fa1d89304db04"
+    },
+    {
+      "path": "study/seal.json",
+      "bytes": 323,
+      "sha256": "831b43dd6779f6d1e1a0322f1b1856ad5c9a7fffdb47b150dd05b7346a796125"
+    },
+    {
+      "path": "wait_for_artifact.py",
+      "bytes": 882,
+      "sha256": "09a93b9229fc24c12dc1af2f491efe763ba3f2a4ad3188c97fd3e5d72b94258b"
+    },
+    {
+      "path": "website/404.html",
+      "bytes": 256,
+      "sha256": "2515e0e8ca7e29e7cbba13288f760ca5dbdd5f327eabf0800bac3cfc995748e3"
+    },
+    {
+      "path": "website/app.9dfdea0edd9f8f01.js",
+      "bytes": 10451,
+      "sha256": "9dfdea0edd9f8f0112f06478226576c8498f33f1cc258e358b0f6107f0ada3a5"
+    },
+    {
+      "path": "website/index.html",
+      "bytes": 9745,
+      "sha256": "deef7569610cf93cfd024cf84ad503eabb4cabc0f86e59b48676ae5d8caac39f"
+    },
+    {
+      "path": "website/study.json",
+      "bytes": 1466592,
+      "sha256": "4a3e957d68ae26220e15c1500fc880b12b6119ff36916d5e94a125bb805ef98c"
+    },
+    {
+      "path": "website/style.css",
+      "bytes": 6524,
+      "sha256": "a9e19273048fabe61df2658fe3a28c3ffbeab401d90d33d1bfb7d41a6458f9b6"
+    }
+  ],
+  "staged_blob_scan": {
+    "patterns": 5,
+    "hits": 0,
+    "limitation": "Pattern scan, not proof of universal absence"
+  },
+  "excluded": "Source acquisitions, upstream code, private email, screenshots, credentials, internal execution history, bytecode"
+}
