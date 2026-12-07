@@ -1,0 +1,8 @@
+{
+  "sealed_at_utc": "2026-12-07T20:57:48.414563+00:00",
+  "stage": "before scorer implementation and cohort scoring",
+  "files": {
+    "study/inputs.json": "feb43ee765c79e8df8ffd044124758860f25c35872cd8d61852fa1d89304db04",
+    "study/PROTOCOL.md": "b0372b78dfc1b66d76336cedda4701d7285b6fe015c6243209bfa0e16fbf8ae1"
+  }
+}
