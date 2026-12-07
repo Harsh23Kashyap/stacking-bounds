@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "coverage": {
+    "vertices": 4644,
+    "weight_vertex_comparisons": 469044,
+    "row_common_controls": 864,
+    "null_bound_controls": 36,
+    "continuous_checks": 108
+  },
+  "mutants": {
+    "proposal": {
+      "rejected": true,
+      "reason": "proposal mismatch"
+    },
+    "certificate": {
+      "rejected": true,
+      "reason": ""
+    },
+    "missing-case": {
+      "rejected": true,
+      "reason": "missing case"
+    },
+    "source-input": {
+      "rejected": true,
+      "reason": "cohort mismatch"
+    }
+  },
+  "seconds": 29.630236208999122,
+  "raw_sha256": "4a3e957d68ae26220e15c1500fc880b12b6119ff36916d5e94a125bb805ef98c"
+}
