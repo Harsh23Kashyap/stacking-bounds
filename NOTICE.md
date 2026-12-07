@@ -1,0 +1,1 @@
+The MIT license covers original study code, authored inputs and website. Source papers and linked upstream software retain their own rights. No upstream code, PDFs, figures, acquired repository files or private archives are included. Mathematical source attribution: Bhide et al., arXiv2611.03966v1, AppendixEq14.
